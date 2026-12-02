@@ -28,7 +28,7 @@ agent communication.
 Network Configuration, SIEM
 Deployment, Log Analysis.
 
-## Project 2: Bah Automation
+## Project 2: Bash Automation
 Scripting
 **Goal:** Create an automated backup
 script for a linux server.
